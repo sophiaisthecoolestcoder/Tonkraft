@@ -34,4 +34,6 @@ HANDOFF.md
 README.md
 serve.py
 wrangler.jsonc
-*.pdf
+# Root-level only (planning docs). A bare `*.pdf` matches at any depth and
+# silently dropped the published essay assets/essays/die-tonkraft.pdf.
+/*.pdf
