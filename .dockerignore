@@ -20,6 +20,7 @@ specs
 files
 ressources
 deploy
+!deploy/nginx.conf
 Dockerfile
 CLAUDE.md
 HANDOFF.md
