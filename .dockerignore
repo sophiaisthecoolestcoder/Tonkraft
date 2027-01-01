@@ -1,0 +1,33 @@
+# Keep this list in step with .assetsignore: everything not listed here ends
+# up publicly fetchable on the preview server, exactly as on Cloudflare.
+.git
+.wrangler
+node_modules
+assets/videos
+
+# Staged, not yet published (see .assetsignore)
+assets/audio
+assets/grundtoene
+assets/uebungen
+
+# Repo-internal
+.assetsignore
+.dockerignore
+.gitignore
+.claude
+.specify
+specs
+files
+ressources
+deploy
+Dockerfile
+CLAUDE.md
+HANDOFF.md
+README.md
+serve.py
+wrangler.jsonc
+*.pdf
+*.jpg
+*.png
+*.mov
+*.odt

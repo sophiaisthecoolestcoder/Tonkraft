@@ -23,3 +23,8 @@ files/
 !.dev.vars.example
 .env*
 !.env.example
+
+# Local source material and scratch images — not part of the site
+ressources/
+/000042470032_32.jpg
+/image.png
